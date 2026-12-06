@@ -1,4 +1,4 @@
-# MEMEX DeFi Protocol — Technical Assets & Infrastructure
+# ΜΣΜΣΧ DeFi Protocol — Technical Assets & Infrastructure
 
 ### 💻 Lead Developer & System Architect
 
