@@ -20,8 +20,8 @@ Welcome to my official developer profile. I am the main architect and creator of
 ### 🛡 Core Repositories & Assets
 * 📄 [MEMEX Mobile Whitepaper & Documentation (English)](https://wlakos.github.io/memes-assets/index-en.html)
 * 📄 [MEMEX Mobile Whitepaper & Documentation (Russian)](https://wlakos.github.io/memes-assets/index.html)
-* 📄 [MEMEX MANIFESTO (English)](https://wlakos.github.io/memes-assets/manifest-en.html)
-* 📄 [MEMEX MANIFESTO (Russian)](https://wlakos.github.io/memes-assets/manifest.html)
+* 📄 [MEMEX MANIFESTO Why the $10 Price Target (English)](https://wlakos.github.io/memes-assets/manifest-en.html)
+* 📄 [MEMEX MANIFESTO Why the $10 Price Target (Russian)](https://wlakos.github.io/memes-assets/manifest.html)
 
 ---
 
