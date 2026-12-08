@@ -30,6 +30,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 * **Telegram Announcement Channel:** [https://t.me/MEMEX_DeFi_Protocol](https://t.me/MEMEX_DeFi_Protocol)
 * **Official Telegram Swap Bot:** [https://t.me/MemexCryptoBot](https://t.me/MemexCryptoBot)
 * **Token Creator & Dev Profile on X:** [https://x.com/wlakos_official](https://x.com/wlakos_official)
+* **Official Swap Hub:** [https://t.me/MemexCryptoBot](https://t.me/MemexCryptoBot)
 
 **Strategic Partner: MEMES Ecosystem:**
 * **Partner Web Platform:** [https://memesc.org](https://memesc.org)
