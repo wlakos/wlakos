@@ -28,6 +28,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 * **Technical Documentation:** [https://docs.memex.gg](https://docs.memex.gg)
 * **Official X (Twitter) Community:** [https://x.com/memexgg](https://x.com/memexgg)
 * **Telegram Announcement Channel:** [https://t.me/MEMEX_DeFi_Protocol](https://t.me/MEMEX_DeFi_Protocol)
+* **Telegram Chat:** [https://t.me/MEMEX_DeFi_Chat](https://t.me/MEMEX_DeFi_Chat)
 * **Official Telegram Swap Bot:** [https://t.me/MemexCryptoBot](https://t.me/MemexCryptoBot)
 * **Token Creator & Dev Profile on X:** [https://x.com/wlakos_official](https://x.com/wlakos_official)
 * **Official Swap Hub:** [https://wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
