@@ -23,7 +23,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 
 ---
 
-### 🌐 🪩 Official Ecosystem Links
+### 🌐 Official Ecosystem Links
 * **Trading Terminal:** [https://app.memex.gg/markets](https://app.memex.gg/markets)
 * **Technical Documentation:** [https://docs.memex.gg](https://docs.memex.gg)
 * **Official X (Twitter) Community:** [https://x.com/memexgg](https://x.com/memexgg)
