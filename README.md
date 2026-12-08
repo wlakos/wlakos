@@ -32,6 +32,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 * **Token Creator & Dev Profile on X:** [https://x.com/wlakos_official](https://x.com/wlakos_official)
 * **Official Swap Hub:** [https://wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
 
+
 **Strategic Partner: MEMES Ecosystem:**
 * **Partner Web Platform:** [https://memesc.org](https://memesc.org)
 * **X (Twitter) Community:** [https://x.com/memeland_tg](https://x.com/memeland_tg)
