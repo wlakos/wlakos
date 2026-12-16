@@ -27,7 +27,6 @@ Welcome to my official developer profile. I am the main architect and creator of
 ### 🌐 Official Ecosystem Links
 * **Trading Terminal:** [https://app.memex.gg/markets](https://app.memex.gg/markets)
 * **Technical Documentation:** [https://docs.memex.gg](https://docs.memex.gg)
-* **Official X (Twitter) Community:** [https://x.com/memexgg](https://x.com/memexgg)
 * **Telegram Announcement Channel:** [https://t.me/memex_defi_protocol](https://t.me/memex_defi_protocol)
 * **Telegram Chat:** [https://t.me/memex_defi_chat_usa](https://t.me/memex_defi_chat_usa)
 * **Official Telegram Swap Bot:** [https://t.me/MemexCryptoBot](https://t.me/MemexCryptoBot)
