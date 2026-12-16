@@ -36,7 +36,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 
 **Strategic Partner: MEMES Ecosystem:**
 * **Partner Web Platform:** [https://memesc.org](https://memesc.org)
-* **X (Twitter) Community:** [https://x.com/memeland_tg](https://x.com/memeland_tg)
+* **X (Twitter) Community:** [https://x.com/metaIand](https://x.com/metaIand)
 * **Telegram Community Channel:** [https://t.me/memes_announcements](https://t.me/memes_announcements)
 * **Web3 Telegram Gaming App:** [https://wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
 
