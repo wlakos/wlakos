@@ -32,7 +32,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 * **Official Telegram Swap Bot:** [https://t.me/MemexCryptoBot](https://t.me/MemexCryptoBot)
 * **Token Creator & Dev Profile on X:** [https://x.com/wlakos_official](https://x.com/wlakos_official)
 * **Official Swap Hub:** [https://wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
-* **Binance Square (Market Analysis & Dev Articles):** [https://www.binance.com/ru-UA/square/profile/wlakos (https://www.binance.com/ru-UA/square/profile/wlakos)
+* **Binance Square (Market Analysis & Dev Articles):** https://www.binance.com/ru-UA/square/profile/wlakos
 
 
 
