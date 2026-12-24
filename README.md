@@ -45,6 +45,11 @@ Welcome to my official developer profile. I am the main architect and creator of
 
 ---
 
+### 🛡️ Official Brand & Intellectual Property
+- **Brand & Geometric Logo Copyright:** [Official ΜΣΜΣΧ Copyright Declaration](https://github.com)
+- **Token Contract Verification:** [Official Solana CA Verification](https://github.com)
+- **Official Swap Hub:** [wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
+
 ### 📩 Contact & Verification
 For institutional inquiries, strategic partnerships, or listing verifications, feel free to reach out directly:
 * **Telegram (Personal Dev Chat):** [@wlakos_official](https://t.me/wlakos_official)
