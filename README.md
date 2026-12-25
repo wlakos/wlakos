@@ -15,7 +15,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 * **Freeze Authority:** Revoked (Disabled — wallets cannot be frozen or blacklisted)
 * **Honeypot Risk:** None (0% — Verified safe, no hidden transfer restrictions or malicious traps)
 * **Trading Status:** Unrestricted Open Trading (100% freely tradable — unrestricted buys & sells, 0% buy/sell tax)
-* **Supply Distribution:** 99.33%+ deployed directly in the decentralized liquidity pool MEMEX / SOL on Orca; developer wallet holds zero team token allocation.
+* **Supply Distribution:** 99.33%+ deployed directly in the decentralized liquidity pool MEMEX / SOL on Orca. Developer * wallet holds zero team token allocation.
 * **Official Liquidity Pool:** (Orca / Dexscreener / Geckoterminal): 
 * **Deflationary Model:** 50% of all platform fee revenues are systematically routed to automated open-market token buybacks via the "Target \$10" Hyper-Buyback protocol.
 * **Trading Pool (MEMEX / SOL):** [Dexscreener Pool](https://dexscreener.com/solana/51ba6rrkicagrzyahvgsvzq67oy3cfr6gzmr4yslnkcj) [Geckoterminal Pool](https://www.geckoterminal.com/ru/solana/pools/51Ba6RRKiCaGrZyaHvgSVZQ67oY3CfR6gzmr4YSLnKCj) [Orca Pool](https://www.orca.so/trade?tokenIn=So11111111111111111111111111111111111111112&tokenOut=FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs)
