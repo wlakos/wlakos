@@ -10,7 +10,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 **MEMEX** is an autonomous DeFi protocol and decentralized exchange designed for high-performance trading across crypto, memecoins, tokenized equities, and Real World Assets (RWA).
 
 * **Fixed Supply:** 300,000,000 MEMEX (100% Community Fair Launch)
-* **Contract Address (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
+* **[Contract Address](https://solscan.io/token/FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs) (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
 * **Mint Authority:** Revoked (Disabled — fixed supply, no new tokens can ever be minted)
 * **Freeze Authority:** Revoked (Disabled — wallets cannot be frozen or blacklisted)
 * **Honeypot Risk:** None (0% — Verified safe, no hidden transfer restrictions or malicious traps)
