@@ -52,7 +52,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 ---
 
 ### 🛡️ Official Brand & Intellectual Property
-- **Brand & Geometric Logo Copyright:** [Official ΜΣΜΣΧ Copyright Declaration](https://github.com/wlakos/memes-assets/blob/main/brand-copyright.md)
+- **Brand & Geometric Logo Copyright:** [Official ΜΣΜΣΧ Copyright Declaration](https://github.com/wlakos/memes-assets/blob/main/token-verification.md)
 - **Token Contract Verification:** [Official Solana CA Verification](https://github.com/wlakos/memes-assets/blob/main/verification.md)
 - **Official Swap Hub:** [wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
 
