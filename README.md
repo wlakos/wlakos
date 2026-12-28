@@ -57,7 +57,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 - **Master Brand Copyright & Ecosystem Verification:** [Official ΜΣΜΣΧ Copyright Declaration](https://github.com/wlakos/memes-assets/blob/main/verification.md)    
 - **Brand & Geometric Logo Copyright:** [Official Brand & Geometric Logo Copyright](https://github.com/wlakos/memes-assets/blob/main/brand-copyright.md) 
 - **Token Contract Verification & Copyright:** [Official Solana CA Verification & Copyright](https://github.com/wlakos/memes-assets/blob/main/token-verification.md)
-- **Official Swap Hub Copyright:** [Official ΜΣΜΣΧ Swap Hub Architecture & Intellectual Property Copyright](https://wlakos.github.io/memex-exchange)
+- **Official Swap Hub Copyright:** [Official ΜΣΜΣΧ Swap Hub Architecture & Intellectual Property Copyright](https://github.com/wlakos/memes-assets/blob/main/swaphub-copyright.md)
 
 ### 📩 Contact & Verification
 For institutional inquiries, strategic partnerships, or listing verifications, feel free to reach out directly:
