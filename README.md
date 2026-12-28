@@ -62,7 +62,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 ### 🎨 Official Logo & Asset Copyright (Protected Source Files)
 **Copyright © 2026 Vladislav Mironenko (ΜΣΜΣΧ DeFi Protocol). All Rights Reserved.**
 
-* **1. ΜΣΜΣΧ Continuous-Line Geometric Ligature (Banner):** [View Full-Resolution Official Logo (3000×2000 SVG)](https://wlakos.github.io/memes-assets/memex-logo-banner.svg))
+* **1. ΜΣΜΣΧ Continuous-Line Geometric Ligature (Banner):** [View Full-Resolution Official Logo (6000×2000 SVG)](https://wlakos.github.io/memes-assets/memex-logo-banner.svg))
 * **2. Official $MEMEX Token Icon (3D Coin):** [View Full-Resolution Official Token Logo (6000×6000 SVG)](https://wlakos.github.io/memes-assets/memex-logo.svg)
 * **3. Swap Hub Dispatch Console Architecture (UI/UX):** [View Official Swap Hub Interface Capture (1889×896 PNG)](https://wlakos.github.io/memes-assets/memex-swaphub-ui.png))
 
