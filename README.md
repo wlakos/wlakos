@@ -55,8 +55,8 @@ Welcome to my official developer profile. I am the main architect and creator of
   **ΜΣΜΣΧ DeFi Protocol Copyright Declaration:**
   
 - **Master Brand Copyright & Ecosystem Verification:** [Official ΜΣΜΣΧ Copyright Declaration](https://github.com/wlakos/memes-assets/blob/main/verification.md)    
-- **Brand & Geometric Logo Copyright:** [https://github.com/wlakos/memes-assets/blob/main/brand-copyright.md] 
-- **Token Contract Verification & Copyright:** [Official Solana CA Verification](https://github.com/wlakos/memes-assets/blob/main/token-verification.md)
+- **Brand & Geometric Logo Copyright:** [Official Brand & Geometric Logo Copyright](https://github.com/wlakos/memes-assets/blob/main/brand-copyright.md) 
+- **Token Contract Verification & Copyright:** [Official Solana CA Verification & Copyright](https://github.com/wlakos/memes-assets/blob/main/token-verification.md)
 - **Official Swap Hub Copyright:** [wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
 
 ### 📩 Contact & Verification
