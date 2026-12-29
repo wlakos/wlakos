@@ -42,7 +42,7 @@ Welcome to my official developer profile. I am the main architect and creator of
 
 
 **Strategic Partner: MEMES Ecosystem:**
-* **Trading Terminal:** [https://freera.xyz/ru?ref=ZP7MEXGX](https://freera.xyz/ru?ref=ZP7MEXGX)
+* **Trading Terminal:** [https://freera.xyz](https://freera.xyz/ru?ref=ZP7MEXGX)
 * **Partner Web Platform:** [https://memesc.org](https://memesc.org)
 * **X (Twitter) Community:** [https://x.com/metaIand](https://x.com/metaIand)
 * **Play-to-Earn (P2E) Browser Game:** [https://metaland.fun](https://metaland.fun)
