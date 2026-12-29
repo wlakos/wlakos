@@ -31,18 +31,18 @@ Welcome to my official developer profile. I am the main architect and creator of
 ---
 
 ### 🌐 Official Ecosystem Links
-* **Trading Terminal:** [https://app.memex.gg/markets](https://app.memex.gg/markets)
-* **Technical Documentation:** [https://docs.memex.gg](https://docs.memex.gg)
+* **Official Swap Hub:** [https://wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
+* **Whitepaper:** [https://wlakos.github.io/memes-assets/index-en.html](https://wlakos.github.io/memes-assets/index-en.html)
+* **Technical Documentation:** [https://wlakos.github.io/memes-assets/manifest-en.html](https://wlakos.github.io/memes-assets/manifest-en.html)
 * **Telegram Announcement Channel:** [https://t.me/memex_defi_protocol](https://t.me/memex_defi_protocol)
 * **Telegram Chat:** [https://t.me/memex_defi_chat_usa](https://t.me/memex_defi_chat_usa)
-* **Official Telegram Swap Bot:** [https://t.me/memexcryptobot](https://t.me/memexcryptoBot)
 * **Token Creator & Dev Profile on X:** [https://x.com/wlakos_official](https://x.com/wlakos_official)
-* **Official Swap Hub:** [https://wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange)
 * **Binance Square (Market Analysis & Dev Articles):** https://www.binance.com/ru-UA/square/profile/wlakos
 
 
 
 **Strategic Partner: MEMES Ecosystem:**
+* **Trading Terminal:** [https://freera.xyz/ru?ref=ZP7MEXGX](https://freera.xyz/ru?ref=ZP7MEXGX)
 * **Partner Web Platform:** [https://memesc.org](https://memesc.org)
 * **X (Twitter) Community:** [https://x.com/metaIand](https://x.com/metaIand)
 * **Play-to-Earn (P2E) Browser Game:** [https://metaland.fun](https://metaland.fun)
