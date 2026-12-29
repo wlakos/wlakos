@@ -73,4 +73,4 @@ For institutional inquiries, strategic partnerships, or listing verifications, f
 * **Telegram (Personal Dev Chat):** [@wlakos_official](https://t.me/wlakos_official)
 * **Twitter / X Profile:** [@wlakos_official](https://x.com/wlakos_official)
 * **Binance Square (Market Analysis & Dev Articles):** https://www.binance.com/ru-UA/square/profile/wlakos
-* **Official Project Email:** [30051977wlakos@gmail.com](mailto:30051977wlakos@gmail.com) | **Domain:** app.memex.gg
+* **Official Project Email:** [30051977wlakos@gmail.com](mailto:30051977wlakos@gmail.com)
