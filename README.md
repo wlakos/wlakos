@@ -2,7 +2,7 @@
 
 ### 💻 Lead Developer & System Architect
 
-Welcome to my official developer profile. I am the main architect and creator of the **MEMEX** token ecosystem, deployed natively on the Solana blockchain. 
+Welcome to my official developer profile. I am the main architect and creator of the **ΜΣΜΣΧ** token ecosystem, deployed natively on the Solana blockchain. 
 
 ---
 
